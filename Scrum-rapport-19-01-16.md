@@ -8,7 +8,7 @@ En début de séance :
 
 Tâches à faire :  
 
-    D 
+    - Mise en place du serveur de base de donnée
 
 Tâches en cours :  
 
