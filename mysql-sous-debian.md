@@ -9,16 +9,23 @@ En début de séance :
 Tâches en cours :
 
 ➔	Test en ligne de commande du SGBD directement (Assadyla) 
+
 ➔	Test en ligne de commande du SGBD à distance (guillaume)
+
 ➔	Test et validation des test avec issues (Christopher et mathieu) 
 
 Tâches effectués :
 
 ➔	Création et partage sur GitHub ( guillaume)
+
 ➔	mise en place web2py ( guillaume)
+
 ➔	documentation technique github et putty ( crhistopher) 
+
 ➔	remplacer sqllite (assad)
+
 ➔	redaction note limite sqllite (assad)
+
 ➔	mise en place du serveur de base de donnée (guillaume)
 
 
